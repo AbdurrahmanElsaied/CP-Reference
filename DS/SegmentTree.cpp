@@ -4,7 +4,7 @@
 using namespace __gnu_pbds;
 using namespace std;
 template<class T> using ordered_set = tree<T, null_type, std::less_equal<T>, rb_tree_tag, tree_order_statistics_node_update>;
-#define ll long long
+#define int long long
 #define all(x) x.begin(), x.end()
 #define rall(x) x.rbegin(), x.rend()
 #define fix(x, m) (((x) % (m) + (m)) % (m))
@@ -83,9 +83,9 @@ struct segtree{
     }
 };
 
-int main() {
+signed main() {
     Fast();
-    
+    //https://codeforces.com/gym/105940/problem/F
     
     return 0;
     }

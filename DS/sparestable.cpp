@@ -1,3 +1,17 @@
+  #include<bits/stdc++.h>
+#include<ext/pb_ds/assoc_container.hpp>
+#include<ext/pb_ds/tree_policy.hpp>
+using namespace __gnu_pbds;
+using namespace std;
+template<class T> using ordered_set = tree<T, null_type, std::less_equal<T>, rb_tree_tag, tree_order_statistics_node_update>;
+#define int long long
+#define all(x) x.begin(), x.end()
+#define rall(x) x.rbegin(), x.rend()
+void Fast(){    ios::sync_with_stdio(false);  cin.tie(0);cout.tie(0);}
+const int MOD = 1e9+7;
+const int N=1e6+5;
+const int dx[8] = {1, 0, -1, 0, 1, 1, -1, -1}, dy[8] = {0, 1, 0, -1, -1, 1, -1, 1};
+vector<int> a;
 struct SparseTable{
     vector<vector<int>> sp;
     SparseTable(int n){
@@ -28,3 +42,10 @@ struct SparseTable{
         return min(sp[msk][l] , sp[msk][r-(1<<msk)+1]);
     }
 };
+int32_t main() {
+    Fast();
+    
+    
+    return 0;
+}
+
